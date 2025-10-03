@@ -1,0 +1,124 @@
+/* Style the page with a centered layout and max width */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Style the input field */
+#taskInput {
+    padding: 10px;
+    width: 300px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.2s;
+}
+
+#taskInput:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Make the add button blue with white text and rounded corners */
+#addTaskButton {
+    padding: 10px 15px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* add hover effect to the button */
+#addTaskButton:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+#addTaskButton:active {
+    transform: scale(0.95);
+}
+
+/* style the task list (ul, li) to improve readability */
+#taskList {
+    list-style-type: none;
+    padding: 0;
+    width: 300px;
+}
+
+#taskList li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    background-color: #fff;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#taskList li:hover {
+    background-color: #f9f9f9;
+    transform: scale(1.02);
+}
+
+#taskList li:last-child {
+    border-bottom: none;
+}
+
+/* Style completed tasks with a line-through effect */
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Style the delete-button class to be red with white text and rounded corners */
+.delete-button {
+    padding: 5px 10px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* add hover effect to the delete button */
+.delete-button:hover {
+    background-color: #c82333;
+    transform: scale(1.1);
+}
+
+.delete-button:active {
+    transform: scale(0.9);
+}
+
+/* Style the update-button class to be yellow with black text and rounded corners */
+.update-button {
+    padding: 5px 10px;
+    background-color: #ffc107;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px; /* Add some space between buttons */
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* add hover effect to the update button */
+.update-button:hover {
+    background-color: #e0a800;
+    transform: scale(1.1);
+}
+
+.update-button:active {
+    transform: scale(0.9);
+}
